@@ -14,8 +14,7 @@ export default function Hero() {
 
           <p className="hero-text">
             En Toco evaluamos tus bienes con criterio profesional para ofrecerte
-            una solución rápida, clara y segura. Electrónica, oro, relojería,
-            carros, motos y otros bienes según evaluación.
+            una solución rápida, clara y segura.
           </p>
 
           <div className="hero-actions">
@@ -57,7 +56,7 @@ export default function Hero() {
             <div className="hero-panel-dark">
               <div className="hero-panel-label">Evaluación inicial</div>
 
-              <div className="hero-panel-title">Respuesta rápida</div>
+              <div className="hero-panel-title">Línea de Crédito sin historial</div>
 
               <div className="hero-panel-text">
                 Cuéntanos qué bien quieres dejar como garantía y revisaremos tu
@@ -67,12 +66,12 @@ export default function Hero() {
               <div className="hero-panel-list">
                 <div className="hero-panel-item">
                   <strong>Bienes aceptados:</strong> electrónica, oro,
-                  relojería, carros, motos y otros.
+                  relojería, carros, motos, CriptoActivos y otros.
                 </div>
 
                 <div className="hero-panel-item">
-                  <strong>Operación inicial:</strong> Medellín y área
-                  metropolitana.
+                  <strong>Operación:</strong> Medellín y Area
+                  Metropolitana.
                 </div>
 
                 <div className="hero-panel-item">
@@ -89,7 +88,7 @@ export default function Hero() {
 
               <div className="hero-panel-mini">
                 <div className="hero-mini-label">Marca</div>
-                <div className="hero-mini-value">Toco</div>
+                <div className="hero-mini-value">Toco Colombia</div>
               </div>
             </div>
           </div>
